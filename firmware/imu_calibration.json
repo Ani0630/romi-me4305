@@ -1,0 +1,1 @@
+{"profile": [250, 255, 9, 0, 71, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 232, 3, 224, 1], "gyro_cal": 3, "config": {"units": 128, "mode": 8, "yaw_axis": "z", "heading_sign": -1, "address": 40, "axis_map": 36, "yaw_sign": -1, "mounting": "reported 90 deg clockwise in plane; flat, chip up assumed", "axis_sign": 0}, "version": 1, "accel_cal": 3}
